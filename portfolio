@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio - Seu Nome</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --primary: #0A3D62;
+    --secondary: #F39C12;
+    --bg: #F4F6F7;
+    --text: #2C3E50;
+    --light: #ffffff;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+header {
+    background: var(--primary);
+    color: var(--light);
+    text-align: center;
+    padding: 4rem 1rem;
+}
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+nav {
+    background-color: var(--light);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+nav ul li {
+    margin: 0 1rem;
+}
+nav ul li a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    padding: 1rem;
+    display: block;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: var(--secondary);
+}
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 3rem 1rem;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary);
+}
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+.card {
+    background: var(--light);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.card h3 {
+    margin-bottom: 0.5rem;
+    color: var(--secondary);
+}
+.card p {
+    font-size: 0.95rem;
+}
+footer {
+    background-color: var(--primary);
+    color: var(--light);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+a.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background: var(--secondary);
+    color: var(--light);
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+a.btn:hover {
+    background: #d9820f;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Seu Nome</h1>
+    <p>Desenvolvedor | Analista de Sistemas | Criador de Soluções</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Sou apaixonado por tecnologia e desenvolvimento de sistemas que resolvem problemas reais. Tenho experiência com [linguagens] e foco em [área de interesse].</p>
+</section>
+
+<section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Java</h3>
+            <p>Desenvolvimento backend com Spring Boot.</p>
+        </div>
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Aplicações web dinâmicas com React e Node.js.</p>
+        </div>
+        <div class="card">
+            <h3>Banco de Dados</h3>
+            <p>MySQL, PostgreSQL e MongoDB.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Sistema de Estoque</h3>
+            <p>Aplicação web para controle de estoque.</p>
+            <a href="https://github.com/seuusuario/estoque" target="_blank" class="btn">Ver no GitHub</a>
+        </div>
+        <div class="card">
+            <h3>API de Clima</h3>
+            <p>API REST para previsão do tempo.</p>
+            <a href="https://github.com/seuusuario/clima-api" target="_blank" class="btn">Ver no GitHub</a>
+        </div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <p>Email: seuemail@exemplo.com</p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/seuusuario" target="_blank">linkedin.com/in/seuusuario</a></p>
+    <p>GitHub: <a href="https://github.com/seuusuario" target="_blank">github.com/seuusuario</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Seu Nome - Todos os direitos reservados</p>
+</footer>
+
+<script>
+// Rolagem suave
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+
+</body>
+</html>
